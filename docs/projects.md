@@ -1,8 +1,10 @@
 ---
 title: "Projects"
 hide:
-    - toc
+    - navigation
 ---
+
+# Projects
 
 ## SWGO sensitivity to LIV
 
@@ -18,6 +20,7 @@ Collaborators: [Michele Doro](https://userswww.pd.infn.it/~mdoro/index.html) (Un
     Published research paper titled "*Is There New Physics Beyond 30 TeV in the BOAT?*" in *Physics of the Dark Universe*. We study the possibility of new physics signals in the extrapolated spectrum of [GRB 221009A](https://en.wikipedia.org/wiki/GRB_221009A). You can find the paper [here](https://www.sciencedirect.com/science/article/pii/S2212686426001780?via%3Dihub).
 
 ### Gammapy installation
+
 
 The analysis is primarily conducted using the Python package [Gammapy](https://docs.gammapy.org/dev/index.html). One of the recommended installation methods is via [Miniconda](https://docs.anaconda.com/miniconda/). To install Miniconda, run the following command(s) in the terminal:
 
@@ -55,7 +58,7 @@ Collaborators: [José Manuel Carmona](https://personal.unizar.es/jcarmona/) (Uni
     DSR framework. You can find the paper [here](https://iopscience.iop.org/article/10.1088/1475-7516/2025/07/066).
 
 !!! Success
-    Published research paper titled "*Approaches to photon absorption in a Lorentz inavariance violation scenario*" in *Physical Review D*. There we present a novel result for the cross section of the $\gamma\gamma\to e^+e^−$ pair-production process in the quadratic subluminal LIV scenario. You can find the paper [here](https://doi.org/10.1103/PhysRevD.110.063035).
+    Published research paper titled "*Approaches to photon absorption in a Lorentz invariance violation scenario*" in *Physical Review D*. There we present a novel result for the cross section of the $\gamma\gamma\to e^+e^-$ pair-production process in the quadratic subluminal LIV scenario. You can find the paper [here](https://doi.org/10.1103/PhysRevD.110.063035).
 
 ### Gamma-ray Attenuation and Opacity  
 
@@ -79,7 +82,7 @@ $$
 \tau(E,z_s) = \int_{0}^{z_s} dz \, \frac{dl}{dz} \int_{-1}^{1} d\cos\theta \left(\frac{1-\cos\theta}{2}\right) \times \int_{\varepsilon_\text{thr}(E,\theta)}^\infty d\varepsilon \; n(\varepsilon,z) \,\sigma(E(1+z),\varepsilon,\theta) \,.
 $$
 
-Here, $\varepsilon_{\text{thr}}(E, \theta)$ is the minimum background photon energy required to satisfy the threshold condition. The function $n(\varepsilon, z)$ represents the spectral density of the background photons, while $\sigma(E(1+z), \varepsilon, \theta)$ is the pair-production cross-section. The term $dl/dz$ describes the cosmological scaling of the photon’s propagation path and, within the \( \Lambda \)CDM model, is given by
+Here, $\varepsilon_{\text{thr}}(E, \theta)$ is the minimum background photon energy required to satisfy the threshold condition. The function $n(\varepsilon, z)$ represents the spectral density of the background photons, while $\sigma(E(1+z), \varepsilon, \theta)$ is the pair-production cross-section. The term $dl/dz$ describes the cosmological scaling of the photon’s propagation path and, within the $\Lambda$CDM model, is given by
 
 $$
 \frac{dl}{dz} = \frac{1}{(1+z)H_0\sqrt{\Omega_m(1+z)^3+\Omega_\Lambda}}\,,  

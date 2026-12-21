@@ -1,77 +1,113 @@
 site_name: Filip Rescic - personal page
-theme: 
+site_url: https://frescic.me/
+site_author: Filip Rescic
+site_description: >-
+  Filip Rescic, PhD student and teaching assistant
+copyright: "© 2024–2026 Filip Rescic"
+
+theme:
   name: material
+  custom_dir: overrides
+  language: en
+  font: false                     # fonts are self-hosted, see stylesheets/fonts.css
+  favicon: images/favicon.svg
+  icon:
+    logo: material/atom
   features:
     - navigation.tabs
-    #- navigation.tabs.sticky
-    #- navigation.top
-    - navigation.sections
-    #- navigation.tracking
-    - toc.integrate
+    - navigation.top
     - navigation.footer
+    - navigation.instant
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
     - content.code.copy
-  font:
-    text: Roboto 
-  custom_dir: overrides
-  favicon: images/account-circle-outline.svg
-  icon:
-    logo: material/account-circle-outline
-  palette: 
-    # Palette toggle for light mode
-    - scheme: default
+  palette:
+    # Follow the operating system setting
+    - media: "(prefers-color-scheme)"
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-6 
-        name: Switch to dark mode
-
-    # Palette toggle for dark mode
-    - scheme: slate
-      toggle:
-        icon: material/brightness-4
+        icon: material/brightness-auto
         name: Switch to light mode
-plugins: []
-nav: 
-  - index.md
-  - science-teaching.md
-  - papers.md
-  - projects.md
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to system preference
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - News: news.md
+  - Research & Teaching: science-teaching.md
+  - Publications: papers.md
+  - Projects: projects.md
+
 not_in_nav: |
   /nastava.md
-  /portfolio.md
   /teaching.md
+
 markdown_extensions:
+  - abbr
+  - admonition
   - attr_list
+  - def_list
   - md_in_html
+  - toc
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
   - pymdownx.emoji:
-      emoji_index: !!python/name:pymdownx.emoji.twemoji
-      emoji_generator: !!python/name:pymdownx.emoji.to_svg
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
       options:
         custom_icons:
           - overrides/.icons
-  - pymdownx.arithmatex:
-      generic: true
-  - admonition
-  - pymdownx.details
-  - pymdownx.superfences
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
       pygments_lang_class: true
   - pymdownx.inlinehilite
-  - pymdownx.snippets
+  - pymdownx.snippets:
+      base_path: [docs]
+      check_paths: true
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
           class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format    
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_css:
+  - stylesheets/fonts.css
+  - stylesheets/extra.css
+
 extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
-  - javascripts/force-light-mode.js
+
 extra:
   social:
-    - icon: custom/orcid
+    - icon: simple/orcid
       link: https://orcid.org/0000-0002-9664-5414
-    - icon: custom/inspire
+      name: ORCID
+    - icon: simple/inspire
       link: https://inspirehep.net/authors/2698695
+      name: INSPIRE-HEP
+    - icon: material/email-outline
+      link: mailto:filip.rescic@uniri.hr
+      name: E-mail

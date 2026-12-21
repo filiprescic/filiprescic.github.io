@@ -1,8 +1,8 @@
 ---
-title: "Teaching"
+title: Teaching
 hide:
-    - toc
-    - navigation
+  - navigation
+  - toc
 ---
 
 # Teaching activities
@@ -15,14 +15,14 @@ hide:
 - [Undergraduate Study Programme *Physics*](https://www.phy.uniri.hr/en/study-programmes/undergraduate.html)
 - [Graduate Study Programmes](https://www.phy.uniri.hr/en/study-programmes/graduate.html)
 
-## Current (2022./2023. - today)
+## Current (2022./2023. – today)
 
-### Undergraduate courses
+Undergraduate courses:
 
 - Physics II: electricity and magnetism
 - Mathematical Methods of Physics II
 
-### Graduate courses
+Graduate courses:
 
 - Elementary particle physics I
 - Quantum Field Theory
