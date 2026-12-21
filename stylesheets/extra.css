@@ -1,0 +1,149 @@
+/* frescic.me — small theme layer on top of Material for MkDocs */
+
+/* ---- Colours & fonts ------------------------------------------------ */
+:root {
+  --md-text-font: "Source Sans 3";
+  --md-code-font: "Source Code Pro";
+  --fr-date-col: 8.5rem;
+}
+
+[data-md-color-scheme="default"] {
+  --fr-head: #1d4e5f;        /* header bar */
+  --fr-link: #1a6a85;
+  --fr-muted: #6b7378;
+  --fr-rule: #dde3e6;
+  --md-primary-fg-color: var(--fr-head);
+  --md-primary-fg-color--light: #2f6d81;
+  --md-primary-fg-color--dark: #143a47;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #c0392b;
+  --md-typeset-a-color: var(--fr-link);
+  --md-footer-bg-color: #23292d;
+  --md-footer-bg-color--dark: #1b2023;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 200;
+  --fr-head: #173f4d;
+  --fr-link: #7cc0d8;
+  --fr-muted: #94a0a6;
+  --fr-rule: #2c3a40;
+  --md-primary-fg-color: var(--fr-head);
+  --md-primary-fg-color--light: #2f6d81;
+  --md-primary-fg-color--dark: #0f2c36;
+  --md-primary-bg-color: #eef3f5;
+  --md-accent-fg-color: #f0907f;
+  --md-typeset-a-color: var(--fr-link);
+}
+
+/* ---- Typography ------------------------------------------------------ */
+.md-typeset { font-size: .84rem; line-height: 1.65; }
+.md-typeset h1 { font-weight: 600; color: var(--md-default-fg-color); margin-bottom: .8em; }
+.md-typeset h2 { font-weight: 600; margin-top: 2em; }
+.md-typeset h3 { font-weight: 600; }
+.md-typeset a:hover { text-decoration: underline; }
+.md-header__title { font-weight: 600; }
+.md-tabs__link { font-size: .76rem; }
+.md-typeset hr { margin: 2em 0; }
+
+/* MathJax: scroll wide equations on phones */
+.md-typeset mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+
+/* ---- Home: photo + bio ---------------------------------------------- */
+.bio {
+  display: flex;
+  gap: 1.8rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+.bio__photo { flex: 0 0 220px; }
+.bio__photo img { display: block; width: 100%; border-radius: 3px; }
+.bio__photo p { margin: 0; }
+.bio__text { flex: 1; min-width: 0; }
+.md-typeset .bio__text h1 { margin: 0 0 .1em; }
+.md-typeset .bio__role { color: var(--fr-muted); margin: 0 0 1em; }
+
+/* Two-column block of short sections */
+.md-typeset .cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2.5rem;
+}
+.md-typeset .cols { margin-top: 1rem; }
+.md-typeset .cols h3 { margin-top: .6em; font-size: 1.05em; }
+.md-typeset .cols ul { margin-top: .3em; }
+
+/* ---- Dated lists (CV style) ------------------------------------------
+   <div class="dated" markdown>
+   - **15. 7. 2026.** Text …
+   </div>
+   The first bold element is put into a left column. */
+.md-typeset .dated ul,
+.md-typeset .dated ol { list-style: none; margin-left: 0; }
+.md-typeset .dated li {
+  position: relative;
+  margin: 0 0 .6em;
+  margin-left: 0;
+  padding-left: var(--fr-date-col);
+}
+.md-typeset .dated li > strong:first-child,
+.md-typeset .dated li > p:first-child > strong:first-child {
+  position: absolute;
+  left: 0;
+  width: calc(var(--fr-date-col) - 1rem);
+  font-weight: 400;
+  color: var(--fr-muted);
+  font-variant-numeric: tabular-nums;
+}
+.md-typeset .dated--wide { --fr-date-col: 11rem; }
+
+/* ---- Publications ----------------------------------------------------- */
+.md-typeset ol.pubs,
+.md-typeset .pubs > ol { margin-left: 1.6em; }
+.md-typeset .pubs > ol > li { margin-bottom: 1.4em; padding-left: .3em; }
+.md-typeset .pubs > ol > li::marker { color: var(--fr-muted); }
+.md-typeset .pubs .title { font-weight: 600; display: block; }
+.md-typeset .pubs .venue { font-style: italic; }
+.md-typeset .pubs details {
+  border: 0; box-shadow: none; background: none;
+  margin: .2em 0 0; padding: 0; font-size: inherit; overflow: visible;
+}
+.md-typeset .pubs details > summary {
+  display: inline; padding: 0; margin: 0; background: none;
+  color: var(--fr-link); font-weight: 400; cursor: pointer;
+}
+.md-typeset .pubs details > summary::before,
+.md-typeset .pubs details > summary::after { display: none; }
+.md-typeset .pubs details > summary:hover { text-decoration: underline; }
+/* No focus ring after a mouse click; keep it for keyboard navigation */
+.md-typeset .pubs details > summary:focus { outline: none; }
+.md-typeset details[class]:focus-within,
+.md-typeset .admonition[class]:focus-within { box-shadow: none; }
+.md-typeset .pubs details > summary:focus-visible { outline: 2px solid var(--fr-link); outline-offset: 2px; }
+.md-typeset .pubs details[open] > summary { margin-bottom: .3em; display: inline-block; }
+.md-typeset .pubs details > p {
+  margin: .3em 0 .6em; padding-left: .9em;
+  border-left: 2px solid var(--fr-rule);
+  color: var(--fr-muted); font-size: .95em;
+}
+
+/* Small "links" line: [arXiv] [DOI] */
+.md-typeset .links { color: var(--fr-muted); }
+
+/* ---- Misc ------------------------------------------------------------- */
+.md-typeset .muted { color: var(--fr-muted); }
+.md-typeset .tabbed-set { margin-top: 1em; }
+
+.embed { position: relative; height: 60vh; min-height: 360px; }
+.embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+@media screen and (max-width: 44.9375em) {
+  .bio { flex-direction: column; }
+  .bio__photo { flex-basis: auto; width: 180px; }
+  .md-typeset .cols { grid-template-columns: 1fr; }
+  .md-typeset .dated li { padding-left: 0; }
+  .md-typeset .dated li > strong:first-child,
+  .md-typeset .dated li > p:first-child > strong:first-child {
+    position: static; display: block; width: auto;
+  }
+}
