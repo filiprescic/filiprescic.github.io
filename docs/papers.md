@@ -23,6 +23,13 @@ TEMPLATE for a new entry (paste at the top of the list):
 
 <div class="pubs" markdown>
 
+1. <span class="title">Electron and photon decays in dimension-six Lorentz-violating QED beyond the asymptotic regime</span>
+   J.M. Carmona, J.L. Cortés, A. Gkioni, **F. Rescic**, M.A. Reyes, T. Terzić<br>
+   <span class="links">[[arXiv:2611.36178](https://arxiv.org/abs/2611.36178)]</span>
+
+    ??? abstract "Abstract"
+        We study the kinematics and dynamics of electron and photon decay processes in a Lorentz-invariance-violating extension of quantum electrodynamics with rotationally invariant higher-dimensional operators of dimension six (quadratic order, $n=2$). As a starting point, we consider the Lagrangian framework introduced in previous works, where Lorentz violation was implemented through additional spatial derivatives. We show that, upon using the Lorentz-invariant equations of motion, this formulation is equivalent to an alternative representation in which the Lorentz-violating terms involve additional temporal derivatives. Working in this latter formulation and employing the standard representation of photon polarization states, we show that decay rates can be computed without introducing modifications of the photon--fermion--fermion vertex. Within this framework, we derive explicit expressions for the decay widths of the processes $e^-\to e^-\gamma$ and $\gamma\to e^-e^+$, going beyond the asymptotic approximation adopted in earlier studies. The present framework will be of direct use for subsequent phenomenological analyses of Lorentz-violating effects in high-energy QED processes relevant to the emission, propagation, and detection of very-high-energy gamma rays, including near-threshold regimes.
+
 1.  <span class="title">Is There New Physics Beyond 30 TeV in the BOAT?</span>
     **F. Rescic**, L. Recabarren Vergara, M. Doro, T. Terzić<br>
     <span class="venue">Physics of the Dark Universe</span> (2026)<br>

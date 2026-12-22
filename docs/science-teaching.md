@@ -19,7 +19,7 @@ Current:
 
 - COST Action CA23130 "*Bridging high and low energies in search of quantum gravity*" ([BridgeQG](https://web.infn.it/BridgeQG/))
 - *Centro de Astropartículas y Física de Altas Energías* ([CAPA](https://capa.unizar.es/))
-- *The Southern Wide-field Gamma-ray Observatory* ([SWGO](https://www.swgo.org/SWGOWiki/doku.php))
+- *The Southern Wide-field Gamma-ray Observatory* ([SWGO](https://www.swgo.org/SWGOWiki/doku.php)) collaboration
 - Research group *Wrinkle* ([Wrinkle](https://wrinkle.uniri.hr/))
 - Quantum Gravity Phenomenology research group of Zaragoza ([QuGraPheno](https://qugraphenozaragoza.wordpress.com/))
 
@@ -30,16 +30,16 @@ Past:
 ### Funding
 
 <div class="dated dated--wide" markdown>
-- **18. 12. 2023. – 17. 12. 2027.** Collaborator on the [Croatian Science Foundation](https://hrzz.hr/en/) project **HRZZ IP-2022-10-4595** "*Very-high-energy Gamma Ray Astronomy in the Multi-messenger Era*"
-- **2024. – 2025.** Collaborator on the [University of Rijeka](https://uniri.hr/en/) project **uniri-iskusni-prirod-23-24** "*UNIRI projekti iskusnih znanstvenika 2023.*"
+- **15. 10. 2026. – 14. 10. 2029.** Collaborator on the [Croatian Science Foundation](https://hrzz.hr/en/) project **IP-2026-8139** "*Precision simulations and calibration for tests of Lorentz invariance with extensive air showers*"
+- **1. 10. 2025. – 30. 9. 2029.** Collaborator on the [University of Rijeka](https://uniri.hr/en/) project **uniri-iz-25-119** "*Search for signatures of quantum gravity in astrophysical measurements*"
+- **18. 12. 2023. – 17. 12. 2027.** Collaborator on the [Croatian Science Foundation](https://hrzz.hr/en/) project **IP-2022-10-4595** "*Very-high-energy Gamma Ray Astronomy in the Multi-messenger Era*"
+- **1. 5. 2024. – 30. 4. 2025.** Collaborator on the [University of Rijeka](https://uniri.hr/en/) project **uniri-iskusni-prirod-23-24** "Search for signatures of quantum gravity in astrophysical measurements"
 - **16. 9. 2024. – 31. 12. 2024.** Research mobility at the [University of Padova](https://www.unipd.it/en/), [Department of Physics and Astronomy "Galileo Galilei"](https://www.dfa.unipd.it/en/). [Croatian Science Foundation](https://hrzz.hr/en/) project **MOBDOK-2023**
 </div>
 
 ### PhD
 
 Supervisors: [Prof. José Manuel Carmona](https://personal.unizar.es/jcarmona/) ([UniZar](https://www.unizar.es/)) and [Assoc. Prof. Tomislav Terzić](https://wrinkle.uniri.hr/tomislav-terzic/) ([UniRi](https://uniri.hr/en/home/))
-
-Thesis topic: *Beyond Einstein: Exploring the Universe’s Transparency through Lorentz Invariance Violation and Doubly Special Relativity in Astrophysical Phenomena*
 
 <div class="dated" markdown>
 
